@@ -1,33 +1,155 @@
 .ui-button {
   align-items: center;
-  border: none;
-  border-radius: 8px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
   cursor: pointer;
   display: inline-flex;
-  font-size: 14px;
-  font-weight: 600;
-  gap: 6px;
-  padding: 10px 16px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
   text-decoration: none;
-  transition: transform 120ms ease, box-shadow 120ms ease;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
 }
 
-.ui-button:disabled {
+.ui-button:visited {
+  color: inherit;
+}
+
+.ui-button:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.ui-button:disabled,
+.ui-button[aria-disabled="true"] {
   cursor: not-allowed;
   opacity: 0.6;
+  pointer-events: none;
 }
 
 .ui-button--primary {
-  background: #3b82f6;
-  color: #ffffff;
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+.ui-button--primary:hover:not(:disabled, [aria-disabled="true"]),
+.ui-button--primary.is-hovered {
+  background: var(--color-primary-hover);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.ui-button--primary:active:not(:disabled, [aria-disabled="true"]),
+.ui-button--primary.is-active {
+  transform: translateY(0);
 }
 
 .ui-button--secondary {
-  background: #e2e8f0;
-  color: #0f172a;
+  background: var(--color-secondary);
+  color: var(--color-secondary-foreground);
 }
 
-.ui-button:hover:not(:disabled) {
-  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.15);
+.ui-button--secondary:hover:not(:disabled, [aria-disabled="true"]),
+.ui-button--secondary.is-hovered {
+  background: var(--color-border);
+  box-shadow: var(--shadow-sm);
   transform: translateY(-1px);
+}
+
+.ui-button--secondary:active:not(:disabled, [aria-disabled="true"]),
+.ui-button--secondary.is-active {
+  transform: translateY(0);
+}
+
+.ui-button--success {
+  background: var(--color-success);
+  color: var(--color-success-foreground);
+}
+
+.ui-button--success:hover:not(:disabled, [aria-disabled="true"]),
+.ui-button--success.is-hovered {
+  background: var(--color-success-hover);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.ui-button--warning {
+  background: var(--color-warning);
+  color: var(--color-warning-foreground);
+}
+
+.ui-button--warning:hover:not(:disabled, [aria-disabled="true"]),
+.ui-button--warning.is-hovered {
+  background: var(--color-warning-hover);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.ui-button--danger {
+  background: var(--color-danger);
+  color: var(--color-danger-foreground);
+}
+
+.ui-button--danger:hover:not(:disabled, [aria-disabled="true"]),
+.ui-button--danger.is-hovered {
+  background: var(--color-danger-hover);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.ui-button--outline {
+  background: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ui-button--outline:hover:not(:disabled, [aria-disabled="true"]),
+.ui-button--outline.is-hovered {
+  background: var(--color-surface-muted);
+  box-shadow: var(--shadow-sm);
+}
+
+.ui-button--ghost {
+  background: transparent;
+  color: var(--color-text);
+}
+
+.ui-button--ghost:hover:not(:disabled, [aria-disabled="true"]),
+.ui-button--ghost.is-hovered {
+  background: var(--color-surface-muted);
+}
+
+.ui-button[data-selected="true"],
+.ui-button[data-pressed="true"],
+.ui-button[data-expanded="true"] {
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+.ui-button[data-invalid="true"] {
+  box-shadow: 0 0 0 2px var(--color-danger);
+}
+
+.ui-button[data-loading="true"] {
+  cursor: progress;
+}
+
+.ui-button.is-focused {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.ui-button__loader {
+  border: 2px solid currentcolor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  height: 12px;
+  width: 12px;
+  animation: ui-button-spin 0.7s linear infinite;
+}
+
+@keyframes ui-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
 }

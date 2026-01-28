@@ -1,28 +1,30 @@
 .ui-input-field {
   display: grid;
-  gap: 6px;
+  gap: var(--space-2);
 }
 
 .ui-input-label {
-  color: #0f172a;
-  font-size: 13px;
-  font-weight: 600;
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
 }
 
 .ui-input {
-  border: 1px solid #cbd5f5;
-  border-radius: 8px;
-  font-size: 14px;
-  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  color: var(--color-text);
 }
 
 .ui-input:focus {
-  border-color: #3b82f6;
+  border-color: var(--color-primary);
   outline: none;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  box-shadow: var(--focus-ring);
 }
 
 .ui-input-helper {
-  color: #64748b;
-  font-size: 12px;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
 }

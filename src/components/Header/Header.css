@@ -11,11 +11,11 @@
 }
 
 .ui-header__title {
-  font-size: 26px;
+  font-size: var(--font-size-2xl);
   margin: 0;
 }
 
 .ui-header__subtitle {
-  color: #64748b;
+  color: var(--color-text-muted);
   margin: 0;
 }

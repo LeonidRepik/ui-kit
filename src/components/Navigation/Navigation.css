@@ -10,14 +10,14 @@
 .ui-navigation__link {
   background: none;
   border: none;
-  color: #0f172a;
+  color: var(--color-text);
   cursor: pointer;
-  font-size: 14px;
-  font-weight: 600;
-  padding: 6px 8px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  padding: var(--space-2);
   text-decoration: none;
 }
 
 .ui-navigation__link:hover {
-  color: #3b82f6;
+  color: var(--color-primary);
 }

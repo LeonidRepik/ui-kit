@@ -1,0 +1,24 @@
+:root[data-theme="dark"] {
+  --color-bg: #0b1220;
+  --color-surface: #111827;
+  --color-surface-muted: #0f172a;
+  --color-text: #f8fafc;
+  --color-text-muted: #94a3b8;
+  --color-border: #1f2937;
+  --color-primary: var(--color-blue-400);
+  --color-primary-hover: var(--color-blue-500);
+  --color-primary-foreground: #0b1220;
+  --color-secondary: #1f2937;
+  --color-secondary-foreground: #f8fafc;
+  --color-success: var(--color-green-500);
+  --color-success-hover: var(--color-green-600);
+  --color-success-foreground: #0b1220;
+  --color-warning: var(--color-amber-500);
+  --color-warning-hover: var(--color-amber-600);
+  --color-warning-foreground: #0b1220;
+  --color-danger: var(--color-red-500);
+  --color-danger-hover: var(--color-red-600);
+  --color-danger-foreground: #0b1220;
+  --color-link: #93c5fd;
+  --focus-ring: 0 0 0 3px rgb(96 165 250 / 35%);
+}

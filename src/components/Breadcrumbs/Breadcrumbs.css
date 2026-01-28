@@ -15,15 +15,15 @@
 }
 
 .ui-breadcrumbs__link {
-  color: #3b82f6;
+  color: var(--color-link);
   text-decoration: none;
 }
 
 .ui-breadcrumbs__label {
-  color: #0f172a;
-  font-weight: 600;
+  color: var(--color-text);
+  font-weight: var(--font-weight-semibold);
 }
 
 .ui-breadcrumbs__separator {
-  color: #94a3b8;
+  color: var(--color-text-muted);
 }

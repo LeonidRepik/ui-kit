@@ -1,11 +1,13 @@
 {
-  "name": "ui-kit",
-  "private": true,
-  "version": "0.0.0",
+  "name": "ui-kit-leo-darkshires",
+  "version": "0.0.2",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run build:lib",
+    "build:app": "tsc -b && vite build",
+    "build:types": "tsc -p tsconfig.build.json",
+    "build:lib": "vite build --mode lib && npm run build:types",
     "lint": "eslint .",
     "lint:styles": "stylelint \"src/**/*.css\"",
     "typecheck": "tsc -b --pretty false",
@@ -17,6 +19,24 @@
     "lint:all": "npm run lint && npm run lint:styles && npm run typecheck && npm run test",
     "prepare": "husky install"
   },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
   "dependencies": {
     "react": "^19.2.0",
     "react-dom": "^19.2.0"

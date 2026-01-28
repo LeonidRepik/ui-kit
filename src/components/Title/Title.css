@@ -1,28 +1,28 @@
 .ui-title {
-  color: #0f172a;
+  color: var(--color-text);
   margin: 0;
 }
 
 .ui-title--h1 {
-  font-size: 32px;
+  font-size: var(--font-size-3xl);
 }
 
 .ui-title--h2 {
-  font-size: 26px;
+  font-size: var(--font-size-2xl);
 }
 
 .ui-title--h3 {
-  font-size: 22px;
+  font-size: var(--font-size-xl);
 }
 
 .ui-title--h4 {
-  font-size: 18px;
+  font-size: var(--font-size-lg);
 }
 
 .ui-title--h5 {
-  font-size: 16px;
+  font-size: var(--font-size-md);
 }
 
 .ui-title--h6 {
-  font-size: 14px;
+  font-size: var(--font-size-sm);
 }
