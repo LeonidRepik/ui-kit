@@ -1,0 +1,9 @@
+.ui-image {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+.ui-image--rounded {
+  border-radius: 12px;
+}

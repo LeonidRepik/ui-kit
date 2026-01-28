@@ -1,0 +1,21 @@
+.ui-article {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+}
+
+.ui-article__title {
+  font-size: 18px;
+  margin: 0;
+}
+
+.ui-article__meta {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.ui-article__content {
+  color: #1e293b;
+}

@@ -1,0 +1,28 @@
+.ui-input-field {
+  display: grid;
+  gap: 6px;
+}
+
+.ui-input-label {
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ui-input {
+  border: 1px solid #cbd5f5;
+  border-radius: 8px;
+  font-size: 14px;
+  padding: 10px 12px;
+}
+
+.ui-input:focus {
+  border-color: #3b82f6;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.ui-input-helper {
+  color: #64748b;
+  font-size: 12px;
+}

@@ -1,0 +1,23 @@
+.ui-navigation__list {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ui-navigation__link {
+  background: none;
+  border: none;
+  color: #0f172a;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 8px;
+  text-decoration: none;
+}
+
+.ui-navigation__link:hover {
+  color: #3b82f6;
+}

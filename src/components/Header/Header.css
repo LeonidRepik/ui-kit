@@ -1,0 +1,21 @@
+.ui-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ui-header__titles {
+  display: grid;
+  gap: 4px;
+}
+
+.ui-header__title {
+  font-size: 26px;
+  margin: 0;
+}
+
+.ui-header__subtitle {
+  color: #64748b;
+  margin: 0;
+}
