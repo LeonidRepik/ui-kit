@@ -1,0 +1,63 @@
+.ui-flex {
+  display: flex;
+}
+
+.ui-flex--row {
+  flex-direction: row;
+}
+
+.ui-flex--column {
+  flex-direction: column;
+}
+
+.ui-flex--align-start {
+  align-items: flex-start;
+}
+
+.ui-flex--align-center {
+  align-items: center;
+}
+
+.ui-flex--align-end {
+  align-items: flex-end;
+}
+
+.ui-flex--align-stretch {
+  align-items: stretch;
+}
+
+.ui-flex--justify-start {
+  justify-content: flex-start;
+}
+
+.ui-flex--justify-center {
+  justify-content: center;
+}
+
+.ui-flex--justify-end {
+  justify-content: flex-end;
+}
+
+.ui-flex--justify-between {
+  justify-content: space-between;
+}
+
+.ui-flex--justify-around {
+  justify-content: space-around;
+}
+
+.ui-flex--gap-sm {
+  gap: var(--space-2);
+}
+
+.ui-flex--gap-md {
+  gap: var(--space-4);
+}
+
+.ui-flex--gap-lg {
+  gap: var(--space-6);
+}
+
+.ui-flex--wrap {
+  flex-wrap: wrap;
+}

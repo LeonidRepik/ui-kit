@@ -24,6 +24,31 @@
   box-shadow: var(--focus-ring);
 }
 
+.ui-input--success {
+  border-color: var(--color-success);
+}
+
+.ui-input--warning {
+  border-color: var(--color-warning);
+}
+
+.ui-input--danger {
+  border-color: var(--color-danger);
+}
+
+.ui-input--outline {
+  background: transparent;
+}
+
+.ui-input--ghost {
+  background: transparent;
+  border-color: transparent;
+}
+
+.ui-input[data-invalid="true"] {
+  border-color: var(--color-danger);
+}
+
 .ui-input-helper {
   color: var(--color-text-muted);
   font-size: var(--font-size-xs);

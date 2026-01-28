@@ -1,0 +1,11 @@
+.ui-paragraph {
+  color: var(--color-text);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}
+
+.ui-paragraph--lead {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-muted);
+}

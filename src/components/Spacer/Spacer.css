@@ -1,0 +1,27 @@
+.ui-spacer {
+  display: block;
+}
+
+.ui-spacer--vertical.ui-spacer--sm {
+  height: var(--space-2);
+}
+
+.ui-spacer--vertical.ui-spacer--md {
+  height: var(--space-4);
+}
+
+.ui-spacer--vertical.ui-spacer--lg {
+  height: var(--space-6);
+}
+
+.ui-spacer--horizontal.ui-spacer--sm {
+  width: var(--space-2);
+}
+
+.ui-spacer--horizontal.ui-spacer--md {
+  width: var(--space-4);
+}
+
+.ui-spacer--horizontal.ui-spacer--lg {
+  width: var(--space-6);
+}

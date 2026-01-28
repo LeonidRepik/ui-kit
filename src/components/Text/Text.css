@@ -1,0 +1,23 @@
+.ui-text {
+  color: var(--color-text);
+}
+
+.ui-text--muted {
+  color: var(--color-text-muted);
+}
+
+.ui-text--primary {
+  color: var(--color-primary);
+}
+
+.ui-text--sm {
+  font-size: var(--font-size-sm);
+}
+
+.ui-text--md {
+  font-size: var(--font-size-md);
+}
+
+.ui-text--lg {
+  font-size: var(--font-size-lg);
+}

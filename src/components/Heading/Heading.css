@@ -1,0 +1,28 @@
+.ui-heading {
+  color: var(--color-text);
+  margin: 0;
+}
+
+.ui-heading--h1 {
+  font-size: var(--font-size-3xl);
+}
+
+.ui-heading--h2 {
+  font-size: var(--font-size-2xl);
+}
+
+.ui-heading--h3 {
+  font-size: var(--font-size-xl);
+}
+
+.ui-heading--h4 {
+  font-size: var(--font-size-lg);
+}
+
+.ui-heading--h5 {
+  font-size: var(--font-size-md);
+}
+
+.ui-heading--h6 {
+  font-size: var(--font-size-sm);
+}

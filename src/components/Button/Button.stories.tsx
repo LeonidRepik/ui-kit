@@ -26,6 +26,12 @@ export const Secondary: Story = {
   },
 };
 
+export const Tertiary: Story = {
+  args: {
+    variant: "tertiary",
+  },
+};
+
 export const Disabled: Story = {
   args: {
     disabled: true,

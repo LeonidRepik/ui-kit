@@ -1,0 +1,10 @@
+.ui-code {
+  font-family: SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, Liberation Mono,
+    Courier New, monospace;
+}
+
+.ui-code--inline {
+  background: var(--color-surface-muted);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-1);
+}

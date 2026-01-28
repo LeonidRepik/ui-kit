@@ -1,0 +1,71 @@
+.ui-icon-button {
+  align-items: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.ui-icon-button--sm {
+  height: 32px;
+  width: 32px;
+}
+
+.ui-icon-button--md {
+  height: 40px;
+  width: 40px;
+}
+
+.ui-icon-button--lg {
+  height: 48px;
+  width: 48px;
+}
+
+.ui-icon-button--primary {
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  border-color: var(--color-primary);
+}
+
+.ui-icon-button--secondary {
+  background: var(--color-secondary);
+  color: var(--color-secondary-foreground);
+}
+
+.ui-icon-button--tertiary {
+  background: transparent;
+  color: var(--color-primary);
+}
+
+.ui-icon-button--success {
+  background: var(--color-success);
+  color: var(--color-success-foreground);
+  border-color: var(--color-success);
+}
+
+.ui-icon-button--warning {
+  background: var(--color-warning);
+  color: var(--color-warning-foreground);
+  border-color: var(--color-warning);
+}
+
+.ui-icon-button--danger {
+  background: var(--color-danger);
+  color: var(--color-danger-foreground);
+  border-color: var(--color-danger);
+}
+
+.ui-icon-button--outline {
+  background: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.ui-icon-button--ghost {
+  background: transparent;
+  color: var(--color-text);
+  border-color: transparent;
+}

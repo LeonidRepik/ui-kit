@@ -1,0 +1,37 @@
+.ui-pagination {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.ui-pagination__button {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-1) var(--space-3);
+  cursor: pointer;
+}
+
+.ui-pagination__button--active {
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  border-color: var(--color-primary);
+}
+
+.ui-pagination__button--success {
+  background: var(--color-success);
+  color: var(--color-success-foreground);
+  border-color: var(--color-success);
+}
+
+.ui-pagination__button--warning {
+  background: var(--color-warning);
+  color: var(--color-warning-foreground);
+  border-color: var(--color-warning);
+}
+
+.ui-pagination__button--danger {
+  background: var(--color-danger);
+  color: var(--color-danger-foreground);
+  border-color: var(--color-danger);
+}

@@ -19,6 +19,18 @@
   text-decoration: none;
 }
 
+.ui-breadcrumbs__link--success {
+  color: var(--color-success);
+}
+
+.ui-breadcrumbs__link--warning {
+  color: var(--color-warning);
+}
+
+.ui-breadcrumbs__link--danger {
+  color: var(--color-danger);
+}
+
 .ui-breadcrumbs__label {
   color: var(--color-text);
   font-weight: var(--font-weight-semibold);

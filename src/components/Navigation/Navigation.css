@@ -21,3 +21,15 @@
 .ui-navigation__link:hover {
   color: var(--color-primary);
 }
+
+.ui-navigation__link--success {
+  color: var(--color-success);
+}
+
+.ui-navigation__link--warning {
+  color: var(--color-warning);
+}
+
+.ui-navigation__link--danger {
+  color: var(--color-danger);
+}

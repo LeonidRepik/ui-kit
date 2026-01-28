@@ -1,0 +1,16 @@
+.ui-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-cols, 3), minmax(0, 1fr));
+}
+
+.ui-grid--gap-sm {
+  gap: var(--space-2);
+}
+
+.ui-grid--gap-md {
+  gap: var(--space-4);
+}
+
+.ui-grid--gap-lg {
+  gap: var(--space-6);
+}

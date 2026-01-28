@@ -1,0 +1,8 @@
+.ui-page {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.ui-page--padded {
+  padding: var(--space-6) 0;
+}

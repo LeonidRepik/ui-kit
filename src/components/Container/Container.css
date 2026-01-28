@@ -1,0 +1,25 @@
+.ui-container {
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+  width: 100%;
+}
+
+.ui-container--sm {
+  max-width: 540px;
+}
+
+.ui-container--md {
+  max-width: 720px;
+}
+
+.ui-container--lg {
+  max-width: 960px;
+}
+
+.ui-container--xl {
+  max-width: 1140px;
+}
+
+.ui-container--fluid {
+  max-width: none;
+}

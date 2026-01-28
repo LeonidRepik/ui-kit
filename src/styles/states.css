@@ -1,0 +1,27 @@
+.ui-control {
+  position: relative;
+}
+
+.ui-control[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.ui-control[data-loading="true"] {
+  cursor: progress;
+}
+
+.ui-control[data-selected="true"],
+.ui-control[data-pressed="true"],
+.ui-control[data-expanded="true"] {
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+.ui-control[data-invalid="true"] {
+  box-shadow: 0 0 0 2px var(--color-danger);
+}
+
+.ui-control.is-focused {
+  box-shadow: var(--focus-ring);
+}

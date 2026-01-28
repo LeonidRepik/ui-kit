@@ -1,0 +1,48 @@
+.ui-link {
+  color: var(--color-link);
+  text-decoration: none;
+}
+
+.ui-link:hover {
+  color: var(--color-primary-hover);
+}
+
+.ui-link--underline {
+  text-decoration: underline;
+}
+
+.ui-link--primary {
+  color: var(--color-primary);
+}
+
+.ui-link--secondary {
+  color: var(--color-text);
+}
+
+.ui-link--tertiary {
+  color: var(--color-text-muted);
+}
+
+.ui-link--success {
+  color: var(--color-success);
+}
+
+.ui-link--warning {
+  color: var(--color-warning);
+}
+
+.ui-link--danger {
+  color: var(--color-danger);
+}
+
+.ui-link--outline {
+  color: var(--color-text);
+}
+
+.ui-link--ghost {
+  color: var(--color-text-muted);
+}
+
+.ui-link.is-visited {
+  color: var(--color-text-muted);
+}
